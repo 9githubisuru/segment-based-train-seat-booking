@@ -1,0 +1,235 @@
+.ticket {
+  background: #fff;
+  border: 1px solid var(--line-hairline);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  max-width: 420px;
+  overflow: hidden;
+}
+
+.ticket-top {
+  padding: 24px 24px 20px;
+}
+
+.ticket-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--line-hairline);
+}
+
+.ticket-row:first-child {
+  border-bottom: none;
+  padding-bottom: 14px;
+}
+
+.ticket-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.ticket-value {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.ticket-row-stations {
+  border-bottom: 1px dashed var(--line-hairline);
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.ticket-station {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--rail-green-dark);
+}
+
+.ticket-row-stations > div:last-child {
+  text-align: right;
+}
+
+.ticket-sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+.ticket-arrow {
+  color: var(--brass);
+  font-size: 18px;
+}
+
+.ticket-fare-row {
+  border-bottom: none;
+  padding-top: 12px;
+}
+
+.ticket-fare {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--brass-dark);
+}
+
+.ticket-perforation {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 8px;
+  position: relative;
+}
+
+.ticket-perforation::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  border-top: 1px dashed var(--track-grey);
+}
+
+.ticket-perforation span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--paper);
+  margin-top: -6px;
+  z-index: 1;
+}
+
+.ticket-bottom {
+  padding: 20px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.field input {
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line-hairline);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.field input:focus {
+  border-color: var(--rail-green);
+  outline: none;
+}
+
+.btn-confirm {
+  margin-top: 6px;
+  padding: 13px 20px;
+  background: var(--rail-green);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background 0.15s ease;
+}
+
+.btn-confirm:hover:not(:disabled) {
+  background: var(--rail-green-dark);
+}
+
+.btn-confirm:disabled {
+  background: var(--track-grey);
+}
+
+.ticket-error {
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 13px;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  line-height: 1.4;
+}
+
+/* Confirmation ticket */
+.ticket-confirmed .ticket-top {
+  background: var(--rail-green);
+  color: #fff;
+}
+
+.ticket-confirmed .ticket-label,
+.ticket-confirmed .ticket-sub,
+.ticket-confirmed .ticket-value {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.ticket-confirmed .ticket-station,
+.ticket-confirmed .ticket-fare {
+  color: #fff;
+}
+
+.ticket-confirmed .ticket-row,
+.ticket-confirmed .ticket-row-stations {
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.ticket-stamp {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brass);
+  border: 1.5px solid var(--brass);
+  border-radius: 20px;
+  padding: 4px 12px;
+  margin-bottom: 12px;
+}
+
+.ticket-confirmation-footer {
+  padding: 18px 24px 24px;
+  text-align: center;
+}
+
+.ticket-confirmation-footer .booking-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin-bottom: 14px;
+}
+
+.btn-secondary {
+  padding: 11px 20px;
+  background: none;
+  border: 1.5px solid var(--rail-green);
+  color: var(--rail-green);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background: var(--rail-green);
+  color: #fff;
+}

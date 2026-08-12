@@ -1,0 +1,72 @@
+:root {
+  /* Color: warm ivory paper, deep tea-estate green, brass accent */
+  --paper: #FAF6ED;
+  --paper-dim: #F1EBDB;
+  --ink: #2B2620;
+  --ink-soft: #6B6255;
+  --rail-green: #1F4B3F;
+  --rail-green-dark: #163A30;
+  --brass: #C08A28;
+  --brass-dark: #9C6E1E;
+  --track-grey: #B9AF9C;
+  --line-hairline: #DCD3BE;
+  --danger: #A83A32;
+  --danger-bg: #FBEAE7;
+  --success: #2E6B4F;
+  --success-bg: #E9F3EC;
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Layout */
+  --radius: 3px;
+  --shadow-card: 0 1px 2px rgba(43, 38, 32, 0.06), 0 4px 16px rgba(43, 38, 32, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0;
+  color: var(--rail-green-dark);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
